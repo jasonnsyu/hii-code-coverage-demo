@@ -1,0 +1,13 @@
+# Build artifacts
+target/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
